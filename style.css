@@ -6,7 +6,7 @@ h3{color: rgb(221, 103, 10)}
 h4{color: rgb(221, 103, 10)}
 ol{color: rgb(221, 103, 10)}
 ul{color: rgb(221, 103, 10) }
-section{color: rgb(221, 103, 10)}
+
 hr{color:rgb(221, 103, 10)}
 input{color:rgb(221, 103, 10)}
 button{
@@ -26,9 +26,10 @@ placeholder{color: rgb(221, 103, 10);}
 }
 
 *{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Exo 2", sans-serif;
     line-height: 33px;
     font-size: large;
+    font-weight: bold;
 }
 
 div {
