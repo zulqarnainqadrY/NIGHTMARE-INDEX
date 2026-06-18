@@ -28,20 +28,27 @@ placeholder{color: rgb(221, 103, 10);}
 *{
     font-family: Arial, Helvetica, sans-serif;
     line-height: 33px;
-}
-
-*{
     font-size: large;
 }
-#intro{
-    text-align: center;
-    font-size: larger;
-}
-div{
+
+div {
     background-color: rgb(221, 103, 10);
     color: black;
     text-align: center;
     font-size: xx-large;
-    font-weight:bold
+    font-weight: bold;
+    border-style: solid;
+    border-color: white;
+    border-radius: 8px;
 }
-    
+#info{
+    background-color: rgb(221, 103, 10);
+     color: black;
+      border-style: solid;
+      border-color: white;
+        border-radius: 8px;
+        text-align: left;
+        font-size: large;
+        font-weight:bold;
+       
+}
