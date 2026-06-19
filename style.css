@@ -53,3 +53,17 @@ div {
         font-weight:bold;
        
 }
+#pic{
+    border-radius: 15px;
+}
+#title{
+     background-color: rgb(221, 103, 10);
+     color: black;
+      border-style: ridge;
+      border-color:white;
+        border-radius: 10px;
+        text-align:left;
+        font-size: x-large;
+        font-weight:bold;
+        border-width: 10px;
+}
