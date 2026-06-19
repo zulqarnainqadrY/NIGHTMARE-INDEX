@@ -68,3 +68,16 @@ div {
         border-width: 10px;
 }
 
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.comparison-table th, .comparison-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #444;
+}
+.scare-high { color: #f09595; }
+.scare-medium { color: #fac775; }
+.scare-Veryhigh{color: red;}
