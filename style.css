@@ -1,17 +1,17 @@
 body{background-color:black}    
 *{color:white}
-h1{color: rgb(221, 103, 10)}
-h2{color: rgb(221, 103, 10)}
-h3{color: rgb(221, 103, 10)}
-h4{color: rgb(221, 103, 10)}
-ol{color: rgb(221, 103, 10)}
-ul{color: rgb(221, 103, 10) }
+h1{color: #ff4e00}
+h2{color: #ff4e00}
+h3{color: #ff4e00}
+h4{color: #ff4e00}
+ol{color: #ff4e00}
+ul{color: #ff4e00} 
 
-hr{color:rgb(221, 103, 10)}
-input{color:rgb(221, 103, 10)}
+hr{color:#ff4e00}
+input{color:#ff4e00}
 button{
     color:black;
-    background-color:rgb(221, 103, 10);
+    background-color:#ff4e00;
 }
 textarea{ background-color:black;}
 select{ background-color:black;}
@@ -22,7 +22,7 @@ select{ background-color:black;}
     margin-top: 20px;
 }
 .copyright{
-    color: rgb(221, 103, 10);
+    color: #ff4e00;
 }
 
 *{
@@ -33,20 +33,20 @@ select{ background-color:black;}
 }
 
 div {
-    background-color: rgb(221, 103, 10);
+    background:#ff4e00;
     color: black;
     text-align: center;
-    font-size: xx-large;
+    font-size: x-large;
     font-weight: bold;
     border-style: solid;
-    border-color: white;
+    border-color: #ff4e00;
     border-radius: 8px;
 }
 #info{
-    background-color: rgb(221, 103, 10);
+    background-color:#ff4e00;
      color: black;
       border-style: solid;
-      border-color: white;
+      border-color: #ff4e00;
         border-radius: 8px;
         text-align: left;
         font-size: large;
@@ -61,10 +61,10 @@ div {
 
 }
 #title{
-     background-color: rgb(221, 103, 10);
+     background-color: #ff4e00;
      color: black;
-      border-style: ridge;
-      border-color:white;
+      border-style: solid;
+      border-color:#ff4e00;
         border-radius: 10px;
         text-align:left;
         font-size: x-large;
@@ -86,10 +86,10 @@ div {
 .scare-medium { color: #fac775; }
 .scare-Veryhigh{color: red;}
 #scare{
-    background-color: rgb(221, 103, 10);
+    background-color: #ff4e00;
      color: black;
       border-style: solid;
-      border-color: white;
+      border-color: #ff4e00;
         border-radius: 8px;
         text-align: center;
         font-size: large;
