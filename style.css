@@ -42,7 +42,7 @@ div {
     border-color: #ff4e00;
     border-radius: 8px;
 }
-#info{
+.info{
     background-color:#ff4e00;
      color: black;
       border-style: solid;
@@ -53,14 +53,14 @@ div {
         font-weight:bold;
        
 }
-#pic{
+.scare-Veryhigh{
     border-radius: 8px;
     background: #141414;
     border: 1px solid rgba(255,106,26,0.3);
     padding: 24px;
 
 }
-#title{
+.title{
      background-color: #ff4e00;
      color: black;
       border-style: solid;
@@ -85,7 +85,7 @@ div {
 .scare-high { color: #f09595; }
 .scare-medium { color: #fac775; }
 .scare-Veryhigh{color: red;}
-#scare{
+.scare{
     background-color: #ff4e00;
      color: black;
       border-style: solid;
@@ -95,4 +95,7 @@ div {
         font-size: large;
         font-weight:bold;
         display:  inline-block;
+}
+.pic{
+    background: #141414; border: 1px solid rgba(255,106,26,0.3); border-radius: 8px; padding: 24px;
 }
