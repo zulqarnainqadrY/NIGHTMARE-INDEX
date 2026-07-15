@@ -54,7 +54,11 @@ div {
        
 }
 #pic{
-    border-radius: 15px;
+    border-radius: 8px;
+    background: #141414;
+    border: 1px solid rgba(255,106,26,0.3);
+    padding: 24px;
+
 }
 #title{
      background-color: rgb(221, 103, 10);
@@ -81,3 +85,14 @@ div {
 .scare-high { color: #f09595; }
 .scare-medium { color: #fac775; }
 .scare-Veryhigh{color: red;}
+#scare{
+    background-color: rgb(221, 103, 10);
+     color: black;
+      border-style: solid;
+      border-color: white;
+        border-radius: 8px;
+        text-align: center;
+        font-size: large;
+        font-weight:bold;
+        display:  inline-block;
+}
