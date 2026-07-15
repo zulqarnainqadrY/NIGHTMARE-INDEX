@@ -71,30 +71,28 @@ div {
         font-weight:bold;
         border-width: 10px;
 }
-
 .comparison-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
 }
-.comparison-table th, .comparison-table td {
+.comparison-table th,
+.comparison-table td {
   text-align: left;
   padding: 10px 8px;
   border-bottom: 1px solid #444;
 }
 .scare-high { color: #f09595; }
 .scare-medium { color: #fac775; }
-.scare-Veryhigh{color: red;}
-.scare{
-    background-color: #ff4e00;
-     color: black;
-      border-style: solid;
-      border-color: #ff4e00;
-        border-radius: 8px;
-        text-align: center;
-        font-size: large;
-        font-weight:bold;
-        display:  inline-block;
+.scare-very-high { color: #ff4444; font-weight: 500; }
+.scare-label {
+  background-color: #ff4e00;
+  color: #000;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
 }
 .pic{
     background: #141414; border: 1px solid rgba(255,106,26,0.3); border-radius: 8px; padding: 24px;
