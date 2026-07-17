@@ -1,0 +1,51 @@
+body{background-color:black}    
+*{color:white}
+h1{color: #B11226}
+h2{color: #B11226}
+h3{color: #B11226}
+h4{color: #B11226}
+ol{color: #B11226}
+ul{color: #B11226} 
+
+hr{color:#B11226}
+input{color:#B11226}
+button{
+    color:black;
+    background-color:#B11226;
+}
+textarea{ background-color:black;}
+select{ background-color:black;}
+
+
+
+*{
+    font-family: "Exo 2", sans-serif;
+    line-height: 33px;
+    font-size: large;
+    font-weight: bold;
+}
+
+
+.info{
+    background-color:#B11226;
+     color: black;
+      border-style: solid;
+      border-color: #B11226;
+        border-radius: 8px;
+        text-align: left;
+        font-size: large;
+        font-weight:bold;
+       
+}
+
+.cards{
+    text-align: center;
+    background-color: #B11226;
+    color: black;
+    border-radius: 8px;
+    border-style: solid;
+    width: 30%;
+
+    
+}
+

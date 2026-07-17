@@ -1,17 +1,17 @@
 body{background-color:black}    
 *{color:white}
-h1{color: #ff4e00}
-h2{color: #ff4e00}
-h3{color: #ff4e00}
-h4{color: #ff4e00}
-ol{color: #ff4e00}
-ul{color: #ff4e00} 
+h1{color: #B11226}
+h2{color: #B11226}
+h3{color: #B11226}
+h4{color: #B11226}
+ol{color: #B11226}
+ul{color: #B11226} 
 
-hr{color:#ff4e00}
-input{color:#ff4e00}
+hr{color:#B11226}
+input{color:#B11226}
 button{
     color:black;
-    background-color:#ff4e00;
+    background-color:#B11226;
 }
 textarea{ background-color:black;}
 select{ background-color:black;}
@@ -22,7 +22,7 @@ select{ background-color:black;}
     margin-top: 20px;
 }
 .copyright{
-    color: #ff4e00;
+    color: #B11226;
 }
 
 *{
@@ -32,21 +32,21 @@ select{ background-color:black;}
     font-weight: bold;
 }
 
-div {
-    background:#ff4e00;
+.NI {
+    background:#B11226;
     color: black;
     text-align: center;
     font-size: x-large;
     font-weight: bold;
     border-style: solid;
-    border-color: #ff4e00;
+    border-color: #B11226;
     border-radius: 8px;
 }
 .info{
-    background-color:#ff4e00;
+    background-color:#B11226;
      color: black;
       border-style: solid;
-      border-color: #ff4e00;
+      border-color:#B11226;
         border-radius: 8px;
         text-align: left;
         font-size: large;
@@ -61,10 +61,10 @@ div {
 
 }
 .title{
-     background-color: #ff4e00;
+     background-color: #B11226;
      color: black;
       border-style: solid;
-      border-color:#ff4e00;
+      border-color:#B11226;
         border-radius: 10px;
         text-align:left;
         font-size: x-large;
@@ -84,9 +84,9 @@ div {
 }
 .scare-high { color: #f09595; }
 .scare-medium { color: #fac775; }
-.scare-very-high { color: #ff4444; font-weight: 500; }
+.scare-very-high { color: #B11226; font-weight: 500; }
 .scare-label {
-  background-color: #ff4e00;
+  background-color: #B11226;
   color: #000;
   border-radius: 8px;
   padding: 4px 12px;
@@ -95,5 +95,14 @@ div {
   display: inline-block;
 }
 .pic{
-    background: #141414; border: 1px solid rgba(255,106,26,0.3); border-radius: 8px; padding: 24px;
+    background: #141414; border: 1px solid #b1122769; border-radius: 8px; padding: 24px;
+}
+
+
+
+.under-construction-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
