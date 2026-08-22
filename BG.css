@@ -1,4 +1,10 @@
-body{background-color:black}    
+body {
+    background-image: url("BeginnersGuide\ background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
 *{color:white}
 h1{color: #B11226}
 h2{color: #B11226}
@@ -44,8 +50,43 @@ select{ background-color:black;}
     color: black;
     border-radius: 8px;
     border-style: solid;
-    width: 30%;
+    width: 450px;
 
     
 }
-
+.container{
+    display:flex;
+    gap: 8px;
+}
+.left{
+    width:35%
+}
+.right{
+    width:65%
+    
+}
+.right iframe{
+    width:100%;
+    height: 500px;
+    background: #141414; border: 1px solid #b1122769; border-radius: 8px; padding: 24px;
+    box-sizing: border-box;
+}
+.footer{
+    text-align: center;
+    background-color: #B11226;
+    color: black;
+    border-radius: 8px;
+    border-style: solid;
+    width: 100%;
+}
+.button{
+    text-align: center;
+    background-color: #B11226;
+    color: black;
+    border-radius: 8px;
+    border-style: solid;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
